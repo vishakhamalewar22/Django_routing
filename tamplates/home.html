@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Contact - Bootstrap Site{% endblock %}
+
+{% block content %}
+
+<section id="hero" class="hero section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Text Column -->
+      <div class="col-lg-6 mb-4 mb-lg-0" data-aos="zoom-out">
+        <h1 class="display-5 fw-bold text-primary">Better Solutions For Your Business</h1>
+        <p class="lead text-muted">
+          We are a team of talented designers making websites with different ideas.
+        </p>
+        <div class="d-flex gap-3">
+          <a href="#about" class="btn btn-primary btn-lg px-4">Get Started</a>
+          <a href="#" class="btn btn-outline-secondary btn-lg d-flex align-items-center gap-2">
+            <i class="bi bi-play-circle"></i> Watch Video
+          </a>
+        </div>
+      </div>
+
+      <!-- Image Column -->
+      <div class="col-lg-6 text-center" data-aos="zoom-out" data-aos-delay="200">
+        <img src="{% static 'images/hero-img.png' %}" class="img-fluid animated" alt="Hero Image">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}

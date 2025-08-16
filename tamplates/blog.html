@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Contact - Bootstrap Site{% endblock %}
+
+{% block content %}
+
+<section id="recent-blog-posts" class="py-5 bg-light">
+
+  <!-- Section Title -->
+  <div class="container text-center mb-5" data-aos="fade-up">
+    <h2 class="fw-bold">Recent Blog Posts</h2>
+    <p class="text-muted">
+      Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+    </p>
+  </div>
+
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Blog Post 1 -->
+      <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="card border-0 shadow-sm h-100 blog-card">
+          <div class="position-relative">
+            <img src="{% static 'images/blog-post-2.webp' %}" class="card-img-top" alt="Blog Post 1">
+            <span class="badge bg-primary position-absolute top-0 start-0 m-3">July 17</span>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Eum ad dolor et. Autem aut fugiat debitis</h5>
+            <div class="text-muted small mb-3">
+              <i class="bi bi-person"></i> Julia Parker <span class="px-2">/</span>
+              <i class="bi bi-folder2"></i> Politics
+            </div>
+            <a href="#" class="btn btn-sm btn-outline-primary">Read More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 2 -->
+      <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="card border-0 shadow-sm h-100 blog-card">
+          <div class="position-relative">
+            <img src="{% static 'images/blog-post-3.webp' %}" class="card-img-top" alt="Blog Post 2">
+            <span class="badge bg-primary position-absolute top-0 start-0 m-3">July 17</span>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Et repellendus molestiae qui est sed omnis</h5>
+            <div class="text-muted small mb-3">
+              <i class="bi bi-person"></i> Mario Douglas <span class="px-2">/</span>
+              <i class="bi bi-folder2"></i> Sports
+            </div>
+            <a href="#" class="btn btn-sm btn-outline-primary">Read More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Post 3 -->
+      <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="card border-0 shadow-sm h-100 blog-card">
+          <div class="position-relative">
+            <img src="{% static 'images/blog-post-1.webp' %}" class="card-img-top" alt="Blog Post 3">
+            <span class="badge bg-primary position-absolute top-0 start-0 m-3">July 17</span>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Quia assumenda est et veritati tirana ploder</h5>
+            <div class="text-muted small mb-3">
+              <i class="bi bi-person"></i> Lisa Hunter <span class="px-2">/</span>
+              <i class="bi bi-folder2"></i> Economics
+            </div>
+            <a href="#" class="btn btn-sm btn-outline-primary">Read More <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+{% endblock %}
